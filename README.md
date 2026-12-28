@@ -3,7 +3,7 @@
 **NPU-optimized LLM inference on AMD Ryzen AI (XDNA2, up to 32 GB unified RAM)**
 
 Recipes, benchmarks, and quantization pipelines for adapting open models to the Ryzen AI NPU.
-Two primary use-cases: **GraphRAG / ontological indexing** (Graphify) and **coding assistance**.
+Two primary use-cases: **GraphRAG / ontological indexing** (Engram) and **coding assistance**.
 Quantized models published on HuggingFace when benchmarks pass quality gates.
 
 ## Hardware target
@@ -19,7 +19,7 @@ Quantized models published on HuggingFace when benchmarks pass quality gates.
 
 ## Use-cases
 
-### GraphRAG / ontological indexing (Graphify)
+### GraphRAG / ontological indexing (Engram)
 Structured output: entity extraction, relationship triples, ontology grounding.
 Low latency over ≤ 4096 tokens.
 
@@ -57,7 +57,7 @@ Results follow [lm-evaluation-harness](https://github.com/EleutherAI/lm-evaluati
 ### GraphRAG suite
 | Benchmark | Metric |
 |---|---|
-| Graphify-synth-v1 (FR/EN ontology extraction) | F1 triples |
+| Engram-synth-v1 (FR/EN ontology extraction) | F1 triples |
 | JSON-struct (structured output fidelity) | exact match |
 | Long-ctx-4k (faithfulness ≤ 4096 tokens) | ROUGE-L + LLM-judge |
 
